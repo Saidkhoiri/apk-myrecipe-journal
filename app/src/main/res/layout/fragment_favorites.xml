@@ -1,0 +1,63 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <!-- Judul utama -->
+    <TextView
+        android:id="@+id/tvHeaderTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Resep Favorit Anda ❤️"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textColor="@color/text_title"
+        android:layout_marginBottom="4dp"/>
+
+    <!-- Sub judul -->
+    <TextView
+        android:id="@+id/tvHeaderSub"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Resep-resep pilihan yang telah Anda sukai"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:textColor="@color/text_title"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Row judul section + jumlah resep -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:id="@+id/tvSectionTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Resep Favorit"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_title"/>
+
+        <TextView
+            android:id="@+id/tvSectionCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="3 resep"
+            android:textSize="14sp"
+            android:textColor="@color/success_green"/>
+    </LinearLayout>
+
+    <!-- RecyclerView list resep -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvFav"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+</LinearLayout>

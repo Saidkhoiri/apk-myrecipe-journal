@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">resepku</string>
+    <string name="welcome_message">Selamat Datang di Dapur Digital Anda 👋</string>
+    <string name="kategori_resep">Kategori Resep</string>
+    <string name="semua">Semua</string>
+    <string name="cat_pasta">Pasta</string>
+    <string name="cat_ayam">Ayam</string>
+    <string name="cat_daging">Daging</string>
+    <string name="cat_seafood">Seafood</string>
+    <string name="fav_button">Tombol favorit</string>
+    <string name="app_logo">Logo Aplikasi</string>
+    <string name="welcome_back">Selamat Datang Kembali</string>
+    <string name="login_subtitle">Masuk ke dapur digital Anda dan temukan resep favorit</string>
+    <string name="email">Email</string>
+    <string name="email_hint">nama@example.com</string>
+    <string name="password">Password</string>
+    <string name="password_hint">Masukkan password</string>
+    <string name="toggle_password_visibility">Tampilkan/Sembunyikan password</string>
+    <string name="login_button">Masuk ke Dapur Digital</string>
+    <string name="no_account">Belum punya akun? </string>
+    <string name="register_now">Daftar Sekarang</string>
+    <string name="btn_search">Cari</string>
+    <string name="btn_filter">Filter</string>
+    <string name="btn_reset">Reset</string>
+    <string name="btn_search_desc">Tombol cari</string>
+    <string name="welcome_subtitle">Temukan resep lezat, simpan favorit Anda, dan buat masakan sempurna setiap hari</string>
+
+
+</resources>

@@ -1,0 +1,197 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Avatar -->
+        <ImageView
+            android:id="@+id/imgAvatar"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_gravity="center"
+            android:src="@drawable/logo3"
+            android:scaleType="centerInside"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Nama -->
+        <TextView
+            android:id="@+id/tvName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chef Anda"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_title" />
+
+        <!-- Email -->
+        <TextView
+            android:id="@+id/tvEmail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="chef@resepku.com"
+            android:textSize="14sp"
+            android:textColor="@color/text_body"
+            android:layout_marginBottom="20dp" />
+
+        <!-- ===== Card Statistik ===== -->
+        <LinearLayout
+            android:id="@+id/cardStatistik"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_shdw"
+            android:padding="16dp"
+            android:elevation="6dp"
+            android:layout_marginBottom="16dp">
+
+            <!-- Judul di dalam card -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Statistik Anda"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_title"
+                android:layout_marginBottom="12dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <!-- Resep Dibuat -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:id="@+id/tvHistoryCount"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="12"
+                        android:textStyle="bold"
+                        android:textSize="18sp"
+                        android:textColor="@color/primary_orange" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Riwayat Pencarian"
+                        android:textSize="14sp"
+                        android:textColor="@color/text_body" />
+                </LinearLayout>
+
+                <!-- Favorit -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:id="@+id/tvFavoriteCount"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="3"
+                        android:textStyle="bold"
+                        android:textSize="18sp"
+                        android:textColor="@color/red" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Resep Favorit"
+                        android:textSize="14sp"
+                        android:textColor="@color/text_body" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- ===== Card Pengaturan ===== -->
+        <LinearLayout
+            android:id="@+id/cardPengaturan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_shdw"
+            android:padding="16dp"
+            android:elevation="6dp">
+
+            <!-- Judul di dalam card -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pengaturan"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_title"
+                android:layout_marginBottom="12dp"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnEditProfile"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Edit Profil"
+                android:textAllCaps="false"
+                android:stateListAnimator="@null"
+                android:elevation="0dp"
+                android:background="@drawable/box_item"
+                android:textColor="@color/text_title"
+                android:layout_marginBottom="8dp"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnPreference"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Preferensi Masakan"
+                android:textAllCaps="false"
+                android:stateListAnimator="@null"
+                android:elevation="0dp"
+                android:background="@drawable/box_item"
+                android:textColor="@color/text_title"
+                android:layout_marginBottom="8dp"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnNotification"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Notifikasi"
+                android:textAllCaps="false"
+                android:stateListAnimator="@null"
+                android:elevation="0dp"
+                android:background="@drawable/box_item"
+                android:textColor="@color/text_title"/>
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Keluar"
+            android:textColor="@color/red"
+            android:textAllCaps="false"
+            android:background="@drawable/btn_outline_red"
+            android:layout_marginTop="20dp"
+            app:icon="@drawable/ic_logout"
+            app:iconTint="@color/red"
+            app:iconGravity="textStart"
+            app:iconPadding="8dp"
+            app:iconSize="20dp"
+            app:backgroundTint="@null"
+            android:gravity="center" />
+
+    </LinearLayout>
+</ScrollView>
